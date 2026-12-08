@@ -9,6 +9,8 @@ import {
   X,
 } from 'lucide-react';
 
+import { Analytics } from '@vercel/analytics/react';
+
 import {
   PixelSprite,
 } from './components/PixelArt';
@@ -396,6 +398,8 @@ export default function App() {
         onNavigate={navigate}
         onClose={() => setModal(null)}
       />
+
+      <Analytics />
     </div>
   );
 }
